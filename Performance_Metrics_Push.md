@@ -1,29 +1,12 @@
-**Status** (for commit [824e04ca](https://github.com/Samanti-Das/etiss_new/commit/824e04ca))**:**
-
-No significant performance change for TCCJIT<br/>
-
-**Current dhrystone MIPS for TCCJIT** **:** 28.92<br/>
-
-**Previous best for TCCJIT** (recorded in commit [c5da856e](https://github.com/Samanti-Das/etiss_new/commit/c5da856e))**:** 28.84, difference +0.28%<br/>
-
-
-**Status** (for commit [824e04ca](https://github.com/Samanti-Das/etiss_new/commit/824e04ca))**:**
-
-No significant performance change for GCCJIT<br/>
-
-**Current dhrystone MIPS for GCCJIT** **:** 39.27<br/>
-
-**Previous best for GCCJIT** (recorded in commit [c5da856e](https://github.com/Samanti-Das/etiss_new/commit/c5da856e))**:** 39.95, difference -1.70%<br/>
-
-
-**Status** (for commit [824e04ca](https://github.com/Samanti-Das/etiss_new/commit/824e04ca))**:**
-
-No significant performance change for LLVMJIT<br/>
-
-**Current dhrystone MIPS for LLVMJIT** **:** 19.15<br/>
-
-**Previous best for LLVMJIT** (recorded in commit [c5da856e](https://github.com/Samanti-Das/etiss_new/commit/c5da856e))**:** 21.45, difference -10.72%
-
-
-
-
+**Status** (for commit [9e101e78](https://github.com/Samanti-Das/etiss_new/commit/9e101e78))**:**
+🥇 New best performance for TCCJIT!<br/>
+**Current dhrystone MIPS for TCCJIT** **:** 30.35<br/>
+**Previous best for TCCJIT** (recorded in commit [c5da856e](https://github.com/Samanti-Das/etiss_new/commit/c5da856e))**:** 28.84, difference +5.24%<br/>
+**Status** (for commit [9e101e78](https://github.com/Samanti-Das/etiss_new/commit/9e101e78))**:**
+🥇 New best performance for GCCJIT!<br/>
+**Current dhrystone MIPS for GCCJIT** **:** 40.01<br/>
+**Previous best for GCCJIT** (recorded in commit [c5da856e](https://github.com/Samanti-Das/etiss_new/commit/c5da856e))**:** 28.84, difference +38.73%<br/>
+**Status** (for commit [9e101e78](https://github.com/Samanti-Das/etiss_new/commit/9e101e78))**:**
+⚠ Major regression since commit None ⚠<br/>
+**Current dhrystone MIPS for LLVMJIT** **:** 21.84<br/>
+**Previous best for LLVMJIT** (recorded in commit [c5da856e](https://github.com/Samanti-Das/etiss_new/commit/c5da856e))**:** 28.84, difference -24.27%
