@@ -1,1 +1,1 @@
-Performance metrics:
+Welcome to the Wiki!
