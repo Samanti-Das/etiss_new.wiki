@@ -1,26 +1,26 @@
 
-**Status for the tcc Just-In-Time Engine** (for commit [2771ea1f](https://github.com/Samanti-Das/etiss_new/commit/2771ea1f))**:**
+**Status for the tcc Just-In-Time Engine** (for commit [7e318f69](https://github.com/Samanti-Das/etiss_new/commit/7e318f69))**:**
+🥇 New best performance!
+<br/>
+**Current dhrystone MIPS for tcc JIT** **:** 36.38
+<br/>
+**Previous best for tcc JIT** (recorded in commit [7a1ae523](https://github.com/Samanti-Das/etiss_new/commit/7a1ae523))**:** 36.38, difference  1.00%
+<br/>
+<br/>
+**Status for the gcc Just-In-Time Engine** (for commit [7e318f69](https://github.com/Samanti-Das/etiss_new/commit/7e318f69))**:**
 Regression cleared
 <br/>
-**Current dhrystone MIPS for tcc JIT** **:** 32.37
+**Current dhrystone MIPS for gcc JIT** **:** 40.97
 <br/>
-**Previous best for tcc JIT** (recorded in commit [7a1ae523](https://github.com/Samanti-Das/etiss_new/commit/7a1ae523))**:** 36.02, difference -0.10133259300388686
-<br/>
-<br/>
-**Status for the gcc Just-In-Time Engine** (for commit [2771ea1f](https://github.com/Samanti-Das/etiss_new/commit/2771ea1f))**:**
-⚠ Major regression since commit  [66a84e56](https://github.com/Samanti-Das/etiss_new/commit/66a84e56) ⚠
-<br/>
-**Current dhrystone MIPS for gcc JIT** **:** 34.75
-<br/>
-**Previous best for gcc JIT** (recorded in commit [7a1ae523](https://github.com/Samanti-Das/etiss_new/commit/7a1ae523))**:** 46.21, difference -0.2479982687729929
+**Previous best for gcc JIT** (recorded in commit [7a1ae523](https://github.com/Samanti-Das/etiss_new/commit/7a1ae523))**:** 46.21, difference  -11.34%
 <br/>
 <br/>
-**Status for the llvm Just-In-Time Engine** (for commit [2771ea1f](https://github.com/Samanti-Das/etiss_new/commit/2771ea1f))**:**
+**Status for the llvm Just-In-Time Engine** (for commit [7e318f69](https://github.com/Samanti-Das/etiss_new/commit/7e318f69))**:**
 Regression cleared
 <br/>
-**Current dhrystone MIPS for llvm JIT** **:** 23.47
+**Current dhrystone MIPS for llvm JIT** **:** 24.06
 <br/>
-**Previous best for llvm JIT** (recorded in commit [None](https://github.com/Samanti-Das/etiss_new/commit/None))**:** 28.84, difference -0.18619972260748963
+**Previous best for llvm JIT** (recorded in commit [None](https://github.com/Samanti-Das/etiss_new/commit/None))**:** 28.84, difference  -16.57%
 <br/>
 <br/>
 **Graphical Analysis for the last 50 commits:**
