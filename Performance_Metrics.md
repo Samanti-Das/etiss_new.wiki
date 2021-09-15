@@ -1,29 +1,29 @@
 
-**Status for the gcc Just-In-Time Engine** (for commit [55d072e9](https://github.com/Samanti-Das/etiss_new/commit/55d072e9))**:**
+**Status for the gcc Just-In-Time Engine** (for commit [10103f84](https://github.com/Samanti-Das/etiss_new/commit/10103f84))**:**
 No significant performance change
 <br/>
-**Current dhrystone MIPS for gcc JIT** **:** 34.24
+**Current dhrystone MIPS for gcc JIT** **:** 35.31
 <br/>
-**Previous best for gcc JIT** (recorded in commit [20bae823](https://github.com/Samanti-Das/etiss_new/commit/20bae823))**:** 38.73, difference  -11.60%
+**Previous best for gcc JIT** (recorded in commit [20bae823](https://github.com/Samanti-Das/etiss_new/commit/20bae823))**:** 38.73, difference  -8.83%
 <br/>
 <br/>
-**Status for the llvm Just-In-Time Engine** (for commit [55d072e9](https://github.com/Samanti-Das/etiss_new/commit/55d072e9))**:**
+**Status for the llvm Just-In-Time Engine** (for commit [10103f84](https://github.com/Samanti-Das/etiss_new/commit/10103f84))**:**
 No significant performance change
 <br/>
-**Current dhrystone MIPS for llvm JIT** **:** 21.82
+**Current dhrystone MIPS for llvm JIT** **:** 21.44
 <br/>
-**Previous best for llvm JIT** (recorded in commit [7a44d293](https://github.com/Samanti-Das/etiss_new/commit/7a44d293))**:** 22.38, difference  -2.51%
+**Previous best for llvm JIT** (recorded in commit [7a44d293](https://github.com/Samanti-Das/etiss_new/commit/7a44d293))**:** 22.38, difference  -4.21%
 <br/>
 <br/>
-**Status for the tcc Just-In-Time Engine** (for commit [55d072e9](https://github.com/Samanti-Das/etiss_new/commit/55d072e9))**:**
+**Status for the tcc Just-In-Time Engine** (for commit [10103f84](https://github.com/Samanti-Das/etiss_new/commit/10103f84))**:**
 No significant performance change
 <br/>
-**Current dhrystone MIPS for tcc JIT** **:** 27.36
+**Current dhrystone MIPS for tcc JIT** **:** 27.26
 <br/>
-**Previous best for tcc JIT** (recorded in commit [0f234518](https://github.com/Samanti-Das/etiss_new/commit/0f234518))**:** 30.55, difference  -10.43%
+**Previous best for tcc JIT** (recorded in commit [0f234518](https://github.com/Samanti-Das/etiss_new/commit/0f234518))**:** 30.55, difference  -10.77%
 <br/>
 <br/>
-**Graphical Analysis for the last 6 commits:**
+**Graphical Analysis for the last 7 commits:**
 <br/>
 <br/>
 [[performance_metrics.svg]]
